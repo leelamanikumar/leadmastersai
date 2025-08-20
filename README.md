@@ -2,6 +2,10 @@
 
 Student-side exam module built with React (Vite) and Node.js (Express) + MongoDB.
 
+## Live Demo
+- Frontend: https://leadmastersai-1.onrender.com
+- Backend health: https://leadmastersai.onrender.com/api/health
+
 ## Tech
 - Frontend: React + Vite, react-router-dom, axios
 - Backend: Node.js, Express.js, MongoDB (Mongoose), JWT, bcrypt
